@@ -12,7 +12,7 @@ import MobileCheckupPopup from "./components/MobileCheckupPopup";
 
 export default function App() {
   const [activeView, setActiveView] = useState("welcome");
-  const [showMobileMenu, setShowMobileMenu] = useState(true);
+  const [showMobileMenu, setShowMobileMenu] = useState(false);
   const [showPopup, setShowPopup] = useState(false);
    const [showAddMenu, setShowAddMenu] = useState(false);
   return (

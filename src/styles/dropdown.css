@@ -1,12 +1,23 @@
 .mobile-dropdown {
   position: fixed;
-  inset: 0;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 90%;
+  max-width: 380px;
+  max-height: 80vh;
+
   background: #a2ecce;
   color: #3d24ca;
   padding: 20px;
+  border-radius: 16px;
+
   z-index: 999;
   display: flex;
   flex-direction: column;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
 }
 
 .dropdown-header {
@@ -61,7 +72,7 @@
 
 .review-btn {
   margin-top: auto;
-  background: #7aebb6;
+  background: #d5eee2;
   border: none;
   padding: 16px;
   color: #fff;
